@@ -1,6 +1,6 @@
 {
     "name": "matterfirpc",
-    "version": "11.0.0",
+    "version": "12.1.0",
     "port-version": 0,
     "features": {
         "deploy": {
