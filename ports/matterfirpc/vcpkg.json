@@ -1,6 +1,6 @@
 {
     "name": "matterfirpc",
-    "version": "13.1.0",
+    "version": "14.0.0",
     "port-version": 0,
     "features": {
         "deploy": {
@@ -12,9 +12,6 @@
                     "platform": "!(android | ios)"
                 }
             ]
-        },
-        "privacy-cash": {
-            "description": "Enable privacy cash support (requires ts-node and npm)"
         },
         "test": {
             "description": "Build tests",

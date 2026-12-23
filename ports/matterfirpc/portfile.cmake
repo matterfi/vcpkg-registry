@@ -6,18 +6,17 @@ vcpkg_from_git(
   URL
   ssh://git@github.com/matterfi/matterfirpc.git
   REF
-  6819a2a0b4a759ea2ba8e64fd5a601bb7b585c1a
+  090d1663a10ed50b71efb535375059deffc5f383
   HEAD_REF
   master)
 
 vcpkg_check_features(
   OUT_FEATURE_OPTIONS FEATURE_OPTIONS
   FEATURES
-    deploy        MATTERFIRPC_ENABLE_DEPLOY
-    privacy-cash  MATTERFIRPC_ENABLE_PRIVACY_CASH
+    deploy MATTERFIRPC_ENABLE_DEPLOY
 )
 
-set(MFRPC_VERSION_STRING "13.1.0-0-g6819a2a")
+set(MFRPC_VERSION_STRING "14.0.0-0-g090d1663")
 
 vcpkg_cmake_configure(
   SOURCE_PATH

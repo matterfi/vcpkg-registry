@@ -21,7 +21,7 @@
       "port-version": 0
     },
     "matterfirpc": {
-      "baseline": "13.1.0",
+      "baseline": "14.0.0",
       "port-version": 0
     },
     "matterfi-name-oracle": {
