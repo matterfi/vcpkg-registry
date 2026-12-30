@@ -29,7 +29,7 @@
       "port-version": 2
     },
     "opentxs": {
-      "baseline": "3.2.1",
+      "baseline": "4.0.0",
       "port-version": 0
     }
   }
