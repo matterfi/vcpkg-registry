@@ -6,7 +6,7 @@ vcpkg_from_git(
   URL
   ssh://git@github.com/matterfi/matterfirpc.git
   REF
-  090d1663a10ed50b71efb535375059deffc5f383
+  5c3fd1efd75e37c3e737da16171d5c6b0c602abf
   HEAD_REF
   master)
 
@@ -16,7 +16,7 @@ vcpkg_check_features(
     deploy MATTERFIRPC_ENABLE_DEPLOY
 )
 
-set(MFRPC_VERSION_STRING "14.0.0-0-g090d1663")
+set(MFRPC_VERSION_STRING "15.0.0-0-g5c3fd1ef")
 
 vcpkg_cmake_configure(
   SOURCE_PATH
