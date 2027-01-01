@@ -1,7 +1,7 @@
 set(OPENTXS_REPO "ssh://git@github.com/matterfi/opentxs")
-set(OPENTXS_COMMIT "1d9c774eb1319a9ae34366381d4fe979a79c8825")
+set(OPENTXS_COMMIT "e2bb2ce79d17712be79566e94cfe917855ad6c62")
 set(SOURCE_PATH "${DOWNLOADS}/opentxs.git")
-set(OT_VERSION_STRING "4.0.0-0-g1d9c774eb1")
+set(OT_VERSION_STRING "4.0.1-0-ge2bb2ce79d")
 
 find_program(
   GIT
